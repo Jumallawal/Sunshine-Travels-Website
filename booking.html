@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book Your Experience | Sunshine Travels</title>
+<style>
+    /* BOOKING PAGE */
+
+.booking-header {
+    text-align: center;
+    padding: 100px 20px 50px;
+    background: linear-gradient(
+        rgba(0,0,0,0.65),
+        rgba(0,0,0,0.65)
+    ),
+    url("images/Accra Beach.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.booking-header h1 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.booking-container {
+    padding: 80px 10%;
+    background: #f8f8f8;
+}
+
+.booking-form {
+    max-width: 700px;
+    margin: auto;
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 1rem;
+}
+
+.payment-note{
+    background:#fff8e1;
+    padding:20px;
+    border-left:5px solid #FFD700;
+    border-radius:10px;
+    margin:20px 0;
+}
+
+.payment-note h3{
+    margin-bottom:10px;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 15px;
+    background: #FFD700;
+    color: #111;
+    border: none;
+    border-radius: 50px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    opacity: 0.9;
+}
+</style>
+</head>
+
+<body>
+
+<header class="booking-header">
+    <h1>Book Your Ghana Experience</h1>
+    <p>Fill out the form below and we'll contact you to finalize your trip.</p>
+</header>
+
+<section class="booking-container">
+
+    <form
+        class="booking-form"
+        action="https://formspree.io/f/xlgvpqab"
+        method="POST"
+    >
+
+        <div class="form-group">
+            <label for="fullname">Full Name</label>
+            <input
+                type="text"
+                id="fullname"
+                name="Full Name"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email Address</label>
+            <input
+                type="email"
+                id="email"
+                name="Email Address"
+                required
+            >
+        </div>
+
+<div class="form-group">
+
+    <label for="package">
+        Select Package
+    </label>
+
+    <select
+        id="package"
+        name="Selected Package"
+        required
+    >
+
+        <option value="">
+            Choose a Package
+        </option>
+
+        <option>
+            Greater Accra Experience (€350)
+        </option>
+
+        <option>
+            Cape Coast Heritage Tour (€450)
+        </option>
+
+        <option>
+            Ashanti Kingdom Experience (€550)
+        </option>
+
+        <option>
+            Volta Nature Escape (€650)
+        </option>
+
+        <option>
+            Western Region Coastal Discovery (€700)
+        </option>
+
+        <option>
+            Northern Ghana Safari Adventure (€850)
+        </option>
+
+        <option>
+            Full Ghana Experience (€1200)
+        </option>
+
+        <option>
+            Custom Ghana Experience
+        </option>
+
+    </select>
+
+</div>
+
+<div class="form-group">
+
+    <label for="customTrip">
+        Custom Trip Details
+    </label>
+
+    <textarea
+        id="customTrip"
+        name="Custom Trip Details"
+        rows="6"
+        placeholder="Only fill this section if you selected Custom Ghana Experience."
+    ></textarea>
+
+</div>
+        <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input
+                type="tel"
+                id="phone"
+                name="Phone Number"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="travellers">Number of Travellers</label>
+            <input
+                type="number"
+                id="travellers"
+                name="Number of Travellers"
+                min="1"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="destination">Preferred Destination</label>
+            <select
+                id="destination"
+                name="Preferred Destination"
+                required
+            >
+                <option value="">Select a Destination</option>
+                <option>Accra</option>
+                <option>Kumasi</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="date">Preferred Travel Date</label>
+            <input
+                type="date"
+                id="date"
+                name="Travel Date"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="requests">Special Requests</label>
+            <textarea
+                id="requests"
+                name="Special Requests"
+                rows="5"
+                placeholder="Tell us about any special requirements, accommodation preferences, airport pickup, dietary needs, etc."
+            ></textarea>
+        </div>
+
+        <!-- Hidden fields for better email organization -->
+        <input
+            type="hidden"
+            name="_subject"
+            value="New Sunshine Travels Booking Request"
+        >
+
+        <input
+            type="hidden"
+            name="_next"
+            value="Thank You.html"
+        >
+
+        <div class="payment-note">
+
+    <h3>Payment Information</h3>
+
+    <p>
+        Payment is not required at this stage.
+    </p>
+
+    <p>
+        Once your booking request has been reviewed,
+        Sunshine Travels will contact you with
+        availability, final pricing and a secure
+        Stripe payment link.
+    </p>
+
+</div>
+
+        <button type="submit" class="submit-btn">
+            Submit Booking Request
+        </button>
+
+    </form>
+
+</section>
+
+</body>
+</html>

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Booking Received | Sunshine Travels</title>
+
+<style>
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* THANK YOU PAGE */
+
+.thank-you{
+    min-height:100vh;
+    padding:80px 10%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+    background:
+        linear-gradient(
+            rgba(0,0,0,0.65),
+            rgba(0,0,0,0.65)
+        ),
+        url("images/Accra Beach.jpeg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    color:white;
+}
+
+.thank-you h1{
+    font-size:4rem;
+    margin-bottom:20px;
+    color:#FFD700;
+}
+
+.thank-you p{
+    max-width:700px;
+    font-size:1.2rem;
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+.ghana-message{
+    margin-bottom:35px;
+    font-size:1.1rem;
+    font-style:italic;
+    opacity:0.9;
+}
+
+.primary-btn{
+    display:inline-block;
+    padding:15px 35px;
+    background:#FFD700;
+    color:#111;
+    text-decoration:none;
+    font-weight:bold;
+    border-radius:50px;
+    transition:all 0.3s ease;
+}
+
+.primary-btn:hover{
+    transform:translateY(-4px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.25);
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .thank-you h1{
+        font-size:2.8rem;
+    }
+
+    .thank-you p{
+        font-size:1rem;
+    }
+
+    .ghana-message{
+        font-size:1rem;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<section class="thank-you">
+
+    <h1>Booking Received! 🎉</h1>
+
+    <p>
+        Thank you for choosing <strong>Sunshine Travels</strong>.
+        Your booking request has been received successfully and our team
+        will review it shortly.
+    </p>
+
+    <p>
+        We will contact you via email or phone to discuss your itinerary,
+        pricing, accommodation preferences, transportation options, and
+        any special requirements for your Ghana experience.
+    </p>
+
+    <p class="ghana-message">
+        🇬🇭 We look forward to welcoming you to the Heart of West Africa.
+    </p>
+
+    <a href="Sunshine travels.html" class="primary-btn">
+        Return to Sunshine Travels
+    </a>
+
+</section>
+
+</body>
+</html>

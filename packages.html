@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tour Packages | Sunshine Travels</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f5f5f5;
+    color:#333;
+}
+
+header{
+    background:
+    linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+    url("images/Accra Beach.jpeg");
+
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+    padding:120px 20px;
+}
+
+header h1{
+    font-size:3.5rem;
+    margin-bottom:15px;
+}
+
+header p{
+    font-size:1.2rem;
+    max-width:700px;
+    margin:auto;
+}
+
+.notice{
+    background:#fff8e1;
+    text-align:center;
+    padding:20px;
+    font-weight:600;
+}
+
+.packages{
+    padding:80px 8%;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+}
+
+.package-card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.package-card:hover{
+    transform:translateY(-8px);
+}
+
+.package-content{
+    padding:30px;
+}
+
+.package-content h2{
+    margin-bottom:15px;
+}
+
+.price{
+    font-size:2rem;
+    color:#FFD700;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.package-content ul{
+    margin-bottom:20px;
+    padding-left:20px;
+}
+
+.package-content li{
+    margin-bottom:10px;
+}
+
+.package-content p{
+    margin-bottom:20px;
+    line-height:1.6;
+}
+
+.featured{
+    border:3px solid #FFD700;
+}
+
+.custom{
+    border:3px solid #111;
+}
+
+.btn{
+    display:inline-block;
+    background:#FFD700;
+    color:#111;
+    text-decoration:none;
+    padding:12px 25px;
+    border-radius:50px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+.cta{
+    text-align:center;
+    padding:80px 20px;
+    background:#111;
+    color:white;
+}
+
+.cta h2{
+    margin-bottom:15px;
+}
+
+.cta p{
+    max-width:700px;
+    margin:0 auto 25px;
+    line-height:1.7;
+}
+
+.back-home{
+    text-align:center;
+    padding:50px;
+}
+
+@media(max-width:768px){
+
+    header h1{
+        font-size:2.5rem;
+    }
+
+    .packages{
+        padding:60px 5%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Explore Our Ghana Packages</h1>
+    <p>Choose the perfect Ghanaian adventure.</p>
+</header>
+
+<section class="packages">
+
+    <!-- ACCRA -->
+
+    <div class="package-card">
+        <div class="package-content">
+
+            <h2>🇬🇭 Greater Accra Experience</h2>
+            <div class="price">From €350</div>
+
+            <ul>
+                <li>3–4 Days</li>
+                <li>Independence Square</li>
+                <li>Kwame Nkrumah Memorial Park</li>
+                <li>Labadi Beach</li>
+                <li>Osu Oxford Street</li>
+                <li>Accra Mall</li>
+                <li>Airport Pickup Available</li>
+            </ul>
+
+            <p>
+                Experience the vibrant capital city, beautiful beaches,
+                shopping districts, cultural landmarks and exciting nightlife.
+            </p>
+
+            <a href="booking.html" class="btn">Book Now</a>
+
+        </div>
+    </div>
+
+    <!-- CAPE COAST -->
+
+    <div class="package-card">
+        <div class="package-content">
+
+            <h2>🏰 Cape Coast Heritage Tour</h2>
+            <div class="price">From €450</div>
+
+            <ul>
+                <li>4–5 Days</li>
+                <li>Cape Coast Castle</li>
+                <li>Elmina Castle</li>
+                <li>Kakum National Park</li>
+                <li>Canopy Walkway</li>
+                <li>Beach Experiences</li>
+            </ul>
+
+            <p>
+                Discover Ghana's rich history and heritage while enjoying
+                breathtaking coastal scenery.
+            </p>
+
+            <a href="booking.html" class="btn">Book Now</a>
+
+        </div>
+    </div>
+
+    <!-- ASHANTI -->
+
+    <div class="package-card">
+        <div class="package-content">
+
+            <h2>👑 Ashanti Kingdom Experience</h2>
+            <div class="price">From €550</div>
+
+            <ul>
+                <li>4–5 Days</li>
+                <li>Manhyia Palace Museum</li>
+                <li>Kejetia Market</li>
+                <li>Lake Bosomtwe</li>
+                <li>Cultural Villages</li>
+                <li>Kumasi Nightlife</li>
+            </ul>
+
+            <p>
+                Explore the heart of Ashanti culture, traditions and history.
+            </p>
+
+            <a href="booking.html" class="btn">Book Now</a>
+
+        </div>
+    </div>
+
+    <!-- VOLTA -->
+
+    <div class="package-card">
+        <div class="package-content">
+
+            <h2>🌿 Volta Nature Escape</h2>
+            <div class="price">From €650</div>
+
+            <ul>
+                <li>4–6 Days</li>
+                <li>Wli Waterfalls</li>
+                <li>Mount Afadjato</li>
+                <li>Tafi Monkey Sanctuary</li>
+                <li>Volta Lake</li>
+                <li>Eco-Tourism Adventures</li>
+            </ul>
+
+            <p>
+                Perfect for nature lovers seeking mountains, waterfalls and
+                scenic landscapes.
+            </p>
+
+            <a href="booking.html" class="btn">Book Now</a>
+
+        </div>
+    </div>
+
+    <!-- WESTERN -->
+
+    <div class="package-card">
+        <div class="package-content">
+
+            <h2>🌊 Western Region Coastal Discovery</h2>
+            <div class="price">From €700</div>
+
+            <ul>
+                <li>4–6 Days</li>
+                <li>Busua Beach</li>
+                <li>Axim</li>
+                <li>Nzulezu Stilt Village</li>
+                <li>Resort Experiences</li>
+                <li>Surf & Beach Activities</li>
+            </ul>
+
+            <p>
+                Relax along some of Ghana's most beautiful coastlines and
+                hidden gems.
+            </p>
+
+            <a href="booking.html" class="btn">Book Now</a>
+
+        </div>
+    </div>
+
+    <!-- NORTHERN -->
+
+    <div class="package-card">
+        <div class="package-content">
+
+            <h2>🦁 Northern Ghana Safari Adventure</h2>
+            <div class="price">From €850</div>
+
+            <ul>
+                <li>5–7 Days</li>
+                <li>Mole National Park</li>
+                <li>Safari Experiences</li>
+                <li>Elephant Viewing</li>
+                <li>Larabanga Mosque</li>
+                <li>Northern Cultural Tours</li>
+            </ul>
+
+            <p>
+                Experience wildlife, culture and adventure in Northern Ghana.
+            </p>
+
+            <a href="booking.html" class="btn">Book Now</a>
+
+        </div>
+    </div>
+
+    <!-- FULL GHANA -->
+
+    <div class="package-card">
+        <div class="package-content">
+
+            <h2>⭐ Full Ghana Experience</h2>
+            <div class="price">From €1200</div>
+
+            <ul>
+                <li>10–14 Days</li>
+                <li>Accra</li>
+                <li>Cape Coast</li>
+                <li>Kumasi</li>
+                <li>Volta Region</li>
+                <li>Mole National Park</li>
+            </ul>
+
+            <p>
+                The ultimate Ghana adventure covering the country's most
+                iconic destinations.
+            </p>
+
+            <a href="booking.html" class="btn">Book Now</a>
+
+        </div>
+    </div>
+
+    <!-- CUSTOM -->
+
+    <div class="package-card custom">
+        <div class="package-content">
+
+            <h2>✨ Custom Ghana Experience</h2>
+
+            <div class="price">
+                Quote on Request
+            </div>
+
+            <p>
+                Build your dream trip with Sunshine Travels.
+            </p>
+
+            <ul>
+                <li>Choose Any Region</li>
+                <li>Custom Travel Dates</li>
+                <li>Luxury or Budget Options</li>
+                <li>Nightlife Experiences</li>
+                <li>Festival Packages</li>
+                <li>Family & Group Tours</li>
+                <li>Honeymoon Packages</li>
+                <li>Diaspora Heritage Tours</li>
+            </ul>
+
+            <a href="booking.html" class="btn">
+                Build My Trip
+            </a>
+
+        </div>
+    </div>
+
+</section>
+
+<div class="back-home">
+    <a href="index.html" class="btn">
+        🏠 Return Home
+    </a>
+</div>
+
+</body>
+</html>
